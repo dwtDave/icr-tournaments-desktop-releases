@@ -7,7 +7,31 @@ your tournaments on your own computer.
 **This is a beta (version 0.9).** It works, but it is new. For a real event, keep your usual system running
 alongside it.
 
-This repository only holds the installers. There is no source code here.
+This repository only holds the installers and the tester pack. There is no source code here.
+
+## What's in this beta
+
+- **Set up** a tournament with one or more sections: Swiss (FIDE Dutch) or round robin.
+- **Entries:** type players in, or import a CSV file or paste from a spreadsheet. Late entries, withdrawals,
+  requested byes.
+- **Pair** each round, check the draft, change it by hand, publish it.
+- **Results** by keyboard (1, = and 0; F for forfeits), with undo.
+- **Standings** with FIDE tie-breaks, and a **cross table**.
+- **Print** on A4 or **Export PDF**: pairings, result slips, standings, cross table, entries list.
+- **TRF export** for FIDE rating reports.
+- **Safe data:** everything saves as you go, a snapshot after every round, backup to a USB stick or a Dropbox
+  folder.
+
+**Not there yet:** publishing to the website ("Coming soon"), more than one laptop on the same tournament, TRF
+import, automatic updates. The Windows version hasn't been tried on a real Windows PC yet. Full list:
+[Known limits](KNOWN_LIMITS.md).
+
+## Tester pack
+
+- [Tester guide](TESTER_GUIDE.md): install, your first tournament in 10 minutes, keyboard keys, printing, backup,
+  what to do when something goes wrong.
+- [Known limits](KNOWN_LIMITS.md): what isn't there yet.
+- [Test event checklist](TEST_EVENT_CHECKLIST.md): running the app next to your usual system at a club event.
 
 ## Download
 
@@ -43,8 +67,9 @@ After that, the app opens normally.
 
 ## Update
 
-The app doesn't update itself. **Settings → Updates → Check for updates** tells you when a new version is out
-(it also checks once a day when the app starts). **Download** opens the Releases page.
+The app doesn't update itself. It checks once a day when it starts. When a new version is out, the Library
+shows a **New version** label and, inside a tournament, **Settings** in the sidebar has a blue dot; click either one. **Settings →
+Updates → Download** opens the Releases page. **Check for updates** there checks at any time.
 
 1. Optional but sensible: export your tournaments first (**Settings → Backup → Export tournament file**).
 2. Download the new installer for your computer.
@@ -86,4 +111,5 @@ matter). If they differ, delete the file and download it again.
 ## Problems
 
 In the app, **Settings → Diagnostics → Copy diagnostics** copies the app and system details (no player data).
-Send them to whoever gave you the app, with a short note on what happened.
+Paste them into a message to whoever gave you the app, with a short note on what happened: the round, the board,
+what you expected and what you saw. Nothing is sent automatically.
