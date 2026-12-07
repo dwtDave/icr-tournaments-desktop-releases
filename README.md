@@ -32,7 +32,7 @@ This repository only holds the release installers. There is no source code here,
 
 ## Licence
 
-ICR Tournaments is freeware, © 2026 dwtDave, all rights reserved. It is free to download and use for any chess
+ICR Tournaments is freeware, © 2026 Irish Chess Results, all rights reserved. It is free to download and use for any chess
 event, personal or commercial. You may not share copies anywhere except the official download, or modify, reverse
 engineer or resell it. It comes with no warranty. The full licence (`LICENSE`) and the third-party licences
 (`THIRD_PARTY_NOTICES.md`) ship inside every installer.
